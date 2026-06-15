@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>令和モータース｜バイク整備・販売</title>
+  <meta name="description" content="令和モータース。バイクの整備・販売・カスタムの専門店。丁寧な点検と確かな技術で、あなたの愛車を最高の状態に。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.47.0/tabler-icons.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="nav" id="nav">
+    <div class="nav-logo">令和<span>モータース</span></div>
+    <button class="nav-toggle" id="navToggle" aria-label="メニュー">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="#about">ABOUT</a>
+      <a href="#service">SERVICE</a>
+      <a href="#bikes">BIKES</a>
+      <a href="#owner">OWNER</a>
+      <a href="#topics">TOPICS</a>
+      <a href="#contact" class="nav-cta">CONTACT</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-slides" id="heroSlides">
+      <div class="hero-slide slide-1">
+        <div class="hero-text">
+          <div class="hero-en">MOTORCYCLE SERVICE &amp; SALES</div>
+          <h1 class="hero-ja">バイクと、<em>丁寧に。</em><br>令和モータース</h1>
+        </div>
+      </div>
+      <div class="hero-slide slide-2">
+        <div class="hero-text">
+          <div class="hero-en">CUSTOM &amp; MAINTENANCE</div>
+          <h1 class="hero-ja">一台一台に、<br><em>向き合う整備。</em></h1>
+        </div>
+      </div>
+      <div class="hero-slide slide-3">
+        <div class="hero-text">
+          <div class="hero-en">BIKES FOR SALE</div>
+          <h1 class="hero-ja">あなたの<em>次の一台</em>が、<br>ここにある。</h1>
+        </div>
+      </div>
+    </div>
+    <div class="hero-dots" id="heroDots">
+      <button class="dot active" onclick="goSlide(0)" aria-label="スライド1"></button>
+      <button class="dot" onclick="goSlide(1)" aria-label="スライド2"></button>
+      <button class="dot" onclick="goSlide(2)" aria-label="スライド3"></button>
+    </div>
+    <div class="hero-scroll">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="label fade-up">ABOUT</div>
+      <div class="about-inner">
+        <p class="about-lead fade-up delay-1">急がない。<br>あなたのバイクと、<br>しっかり向き合う整備を。</p>
+        <div class="divider fade-up delay-1"></div>
+        <p class="about-body fade-up delay-2">
+          令和モータース は、バイクの整備・販売を手がける個人事業の専門店です。<br>
+          流れ作業ではなく、一台一台のバイクと丁寧に向き合い、<br>
+          オーナーの想いに応えるサービスをご提供しています。<br>
+          整備から販売、カスタムまで、なんでもご相談ください。
+        </p>
+      </div>
+      <div class="about-3col fade-up delay-3">
+        <div class="about-item">
+          <div class="about-num">01</div>
+          <h3 class="about-item-title">丁寧な点検・整備</h3>
+          <p class="about-item-desc">エンジンからブレーキまで、すべての箇所を見逃さず点検。安心して乗れる状態に仕上げます。</p>
+        </div>
+        <div class="about-item">
+          <div class="about-num">02</div>
+          <h3 class="about-item-title">良質な中古車販売</h3>
+          <p class="about-item-desc">整備士の目で厳選した車両のみを取り扱い。購入後のアフターフォローも充実。</p>
+        </div>
+        <div class="about-item">
+          <div class="about-num">03</div>
+          <h3 class="about-item-title">カスタム相談</h3>
+          <p class="about-item-desc">あなただけの一台に仕上げるカスタム施工。小さな要望でも気軽にご相談ください。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE -->
+  <section class="section service-section" id="service">
+    <div class="container">
+      <div class="label fade-up">SERVICE</div>
+      <h2 class="h2 fade-up delay-1">整備メニュー</h2>
+      <div class="h2-en fade-up delay-1">MAINTENANCE MENU</div>
+      <div class="divider red fade-up delay-1"></div>
+    </div>
+    <div class="service-grid fade-up delay-2">
+      <div class="service-item">
+        <i class="ti ti-tool si-icon" aria-hidden="true"></i>
+        <div class="si-name">定期点検</div>
+        <div class="si-desc">エンジン・ブレーキ・タイヤ等の総合点検</div>
+        <div class="si-price">¥8,000〜</div>
+      </div>
+      <div class="service-item">
+        <i class="ti ti-engine si-icon" aria-hidden="true"></i>
+        <div class="si-name">エンジン修理</div>
+        <div class="si-desc">オーバーホールから軽症修理まで対応</div>
+        <div class="si-price">要お見積もり</div>
+      </div>
+      <div class="service-item">
+        <i class="ti ti-refresh si-icon" aria-hidden="true"></i>
+        <div class="si-name">オイル交換</div>
+        <div class="si-desc">高品質オイルへの交換・フィルター交換</div>
+        <div class="si-price">¥3,500〜</div>
+      </div>
+      <div class="service-item">
+        <i class="ti ti-alert-circle si-icon" aria-hidden="true"></i>
+        <div class="si-name">ブレーキ整備</div>
+        <div class="si-desc">パッド交換・フルード交換・清掃</div>
+        <div class="si-price">¥5,000〜</div>
+      </div>
+      <div class="service-item">
+        <i class="ti ti-settings si-icon" aria-hidden="true"></i>
+        <div class="si-name">キャブ・FI調整</div>
+        <div class="si-desc">キャブレター清掃・燃料噴射系メンテ</div>
+        <div class="si-price">¥6,000〜</div>
+      </div>
+      <div class="service-item">
+        <i class="ti ti-bolt si-icon" aria-hidden="true"></i>
+        <div class="si-name">電装系修理</div>
+        <div class="si-desc">バッテリー・ライト・配線トラブル対応</div>
+        <div class="si-price">¥4,000〜</div>
+      </div>
+      <div class="service-item">
+        <i class="ti ti-paint si-icon" aria-hidden="true"></i>
+        <div class="si-name">カスタム・塗装</div>
+        <div class="si-desc">オリジナルカスタム施工・外装塗装</div>
+        <div class="si-price">要お見積もり</div>
+      </div>
+      <div class="service-item">
+        <i class="ti ti-certificate si-icon" aria-hidden="true"></i>
+        <div class="si-name">車検代行</div>
+        <div class="si-desc">車検整備から申請まで一括でお任せ</div>
+        <div class="si-price">¥15,000〜</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BIKES FOR SALE -->
+  <section class="section" id="bikes">
+    <div class="container">
+      <div class="label fade-up">FOR SALE</div>
+      <div class="bikes-header">
+        <div>
+          <h2 class="h2 fade-up delay-1">販売車両</h2>
+          <div class="h2-en fade-up delay-1">BIKES FOR SALE</div>
+        </div>
+        <div class="bikes-nav fade-up delay-1">
+          <button class="bikes-btn" onclick="scrollBikes(-1)" aria-label="前へ">&#8592;</button>
+          <button class="bikes-btn" onclick="scrollBikes(1)" aria-label="次へ">&#8594;</button>
+        </div>
+      </div>
+    </div>
+    <div class="bikes-scroll fade-up delay-2" id="bikesScroll">
+      <div class="bike-item">
+        <div class="bike-img bike-img-1">
+          <div class="bike-overlay"></div>
+        </div>
+        <div class="bike-meta">
+          <div class="bike-tag">STREET</div>
+          <div class="bike-name">CB400SF スペックIII</div>
+          <div class="bike-spec">2019年式 / 7,200km / 車検付</div>
+          <div class="bike-price">298,000<span>円（税込）</span></div>
+        </div>
+      </div>
+      <div class="bike-item">
+        <div class="bike-img bike-img-2">
+          <div class="bike-overlay"></div>
+        </div>
+        <div class="bike-meta">
+          <div class="bike-tag">SPORT</div>
+          <div class="bike-name">CBR600RR 2020年式</div>
+          <div class="bike-spec">2020年式 / 3,500km / 車検付</div>
+          <div class="bike-price">698,000<span>円（税込）</span></div>
+        </div>
+      </div>
+      <div class="bike-item">
+        <div class="bike-img bike-img-3">
+          <div class="bike-overlay"></div>
+        </div>
+        <div class="bike-meta">
+          <div class="bike-tag">NAKED</div>
+          <div class="bike-name">Z900 2021年式</div>
+          <div class="bike-spec">2021年式 / 5,100km / 車検付</div>
+          <div class="bike-price">548,000<span>円（税込）</span></div>
+        </div>
+      </div>
+      <div class="bike-item">
+        <div class="bike-img bike-img-4">
+          <div class="bike-overlay"></div>
+        </div>
+        <div class="bike-meta">
+          <div class="bike-tag">AMERICAN</div>
+          <div class="bike-name">VULCAN S 2018年式</div>
+          <div class="bike-spec">2018年式 / 11,000km / 要整備</div>
+          <div class="bike-price">348,000<span>円（税込）</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <a href="#" class="view-more fade-up delay-3">VIEW MORE <span>&#8594;</span></a>
+    </div>
+  </section>
+
+  <!-- OWNER -->
+  <section class="pickup" id="owner">
+    <div class="pickup-inner fade-up">
+      <div class="pickup-img">
+        <div class="pickup-img-inner">
+          <div class="owner-icon"><i class="ti ti-user" aria-hidden="true"></i></div>
+        </div>
+      </div>
+      <div class="pickup-body">
+        <div class="label">OWNER</div>
+        <h2 class="h2">店主より</h2>
+        <div class="divider"></div>
+        <blockquote class="pickup-quote">「バイクは、乗り手の分身。<br>だから、整備は真剣に。」</blockquote>
+        <p class="pickup-text">バイク整備歴15年。二輪整備士として積んできた経験と技術を、すべてお客様の愛車に注ぎます。どんな些細なことでも、遠慮なくご相談ください。あなたのバイクが、最高のコンディションで走り続けられるよう、全力でサポートします。</p>
+        <div class="pickup-name">令和モータース 店主 / 二輪整備士</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="section" id="topics">
+    <div class="container">
+      <div class="label fade-up">TOPICS</div>
+      <h2 class="h2 fade-up delay-1">お知らせ</h2>
+      <div class="news-grid fade-up delay-2">
+        <div class="news-item">
+          <div class="news-date">2024.06.10</div>
+          <div class="news-cat">お知らせ</div>
+          <p class="news-title">夏の無料点検キャンペーン実施のお知らせ（6/15〜7/31）</p>
+        </div>
+        <div class="news-item">
+          <div class="news-date">2024.05.28</div>
+          <div class="news-cat">新着在庫</div>
+          <p class="news-title">CBR600RR 2020年式 入荷しました</p>
+        </div>
+        <div class="news-item">
+          <div class="news-date">2024.05.01</div>
+          <div class="news-cat">メディア</div>
+          <p class="news-title">地域情報誌「バイクライフ」に掲載されました</p>
+        </div>
+      </div>
+      <a href="#" class="view-more fade-up delay-3">VIEW MORE <span>&#8594;</span></a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact-section" id="contact">
+    <div class="container text-center fade-up">
+      <div class="label light">CONTACT</div>
+      <h2 class="h2 light">お問い合わせ</h2>
+      <div class="h2-en light">CONTACT US</div>
+      <div class="contact-tel">0XX-XXX-XXXX</div>
+      <div class="contact-hours">営業時間 10:00〜19:00　水曜定休</div>
+      <div class="contact-btns">
+        <a href="mailto:info@reiwa-motors.example" class="cbtn cbtn-white">お見積もり依頼</a>
+        <a href="#" class="cbtn cbtn-outline">アクセスを見る</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-logo">令和<span>モータース</span></div>
+        <div class="footer-links">
+          <a href="#about">整備</a>
+          <a href="#bikes">販売</a>
+          <a href="#contact">アクセス</a>
+          <a href="#">プライバシーポリシー</a>
+        </div>
+      </div>
+      <div class="footer-copy">&copy; 2024 令和モータース. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
